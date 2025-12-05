@@ -1,0 +1,5 @@
+{
+  "name": "AI去水印大师 (AI Watermark Remover)",
+  "description": "一个具有科技感的智能图片去水印工具，支持一键自动消除和自定义指令消除，提供去水印前后的实时对比预览。",
+  "requestFramePermissions": []
+}
